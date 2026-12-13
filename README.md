@@ -61,3 +61,7 @@ you do this. Only do it on a network you trust.
 | `ART_STUDIO_HOST` | `127.0.0.1` | Bind address |
 | `ART_STUDIO_PORT` | `8765` | Port |
 | `ART_STUDIO_NO_BROWSER` | (unset) | Set to `1` to skip opening a browser |
+
+## License
+
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
